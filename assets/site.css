@@ -4,7 +4,7 @@ IDEA: a shelf. A plain paper page, and on it one card per game, each card in tha
 PICTURE: real icons and real screenshots of the games; no illustrations of the studio's own.
 COLOUR: paper #F4F0E6, ink #16181D, white cards; colour comes only from the games (Arrowtopia blue, Donut Spin mint, Paws Apart kraft).
 TYPE: Barlow for everything, 800 for titles, 500 for text.
-LAYOUT: top bar, headline with the three icons, three game cards (stacked on phones), how we work, contact, footer.
+LAYOUT: top bar, headline with the game icons, game cards in two columns (stacked on phones), how we work, contact, footer.
 */
 @font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(../fonts/barlow-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(../fonts/barlow-latin-ext-500-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
@@ -47,7 +47,7 @@ p{margin:0 0 1em}a{color:var(--accent);text-underline-offset:3px;font-weight:700
 .shelf .tile{display:grid;place-items:center;background:#E7DBC4;color:#3A2A1E;font-weight:800;font-size:clamp(16px,2vw,21px);line-height:1;letter-spacing:.02em}
 
 /* game cards */
-.games{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .game{background:var(--card);border:1.5px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
 .game .stage{position:relative;height:300px;overflow:hidden;background:var(--g);display:flex;justify-content:center;padding-top:28px}
 .game .stage img.shot{width:72%;max-width:260px;height:auto;align-self:flex-start;border-radius:18px 18px 0 0;border:6px solid #16181D;border-bottom:0;display:block}
