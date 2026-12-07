@@ -62,6 +62,8 @@ p{margin:0 0 1em}a{color:var(--accent);text-underline-offset:3px;font-weight:700
 .chips li{background:color-mix(in srgb,var(--ink) 7%,transparent);border-radius:8px;padding:4px 10px;font-weight:700;font-size:14px;white-space:nowrap}
 .status{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;border-radius:10px;padding:9px 14px;font-weight:800;font-size:15px;min-height:42px}
 .status.soon{background:var(--ink);color:var(--bg)}
+.status.live{background:var(--ink);color:var(--bg);text-decoration:none}
+.status.live:hover{opacity:.88}
 .status.dev{border:2px dashed var(--soft);color:var(--soft)}
 
 /* about and contact */
