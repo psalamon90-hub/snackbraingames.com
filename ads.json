@@ -1,0 +1,11 @@
+{
+  "_comment": "Ad network switch for Snackbrain games (read by the games at start). order: first network shows the ad, the second is the fallback. Allowed values: admob, unity. One value = one network only. Change takes effect at the next app start.",
+  "games": {
+    "heraldom": {
+      "order": [
+        "admob",
+        "unity"
+      ]
+    }
+  }
+}
