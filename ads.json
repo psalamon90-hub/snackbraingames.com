@@ -18,6 +18,12 @@
         "admob",
         "unity"
       ]
+    },
+    "sandly": {
+      "order": [
+        "admob",
+        "unity"
+      ]
     }
   }
 }
