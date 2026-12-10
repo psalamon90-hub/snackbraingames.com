@@ -18,6 +18,12 @@
         "admob",
         "unity"
       ]
+    },
+    "pawsapart": {
+      "order": [
+        "admob",
+        "unity"
+      ]
     }
   }
 }
