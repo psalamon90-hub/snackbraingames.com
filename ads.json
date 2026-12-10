@@ -6,6 +6,12 @@
         "admob",
         "unity"
       ]
+    },
+    "dewsum": {
+      "order": [
+        "admob",
+        "unity"
+      ]
     }
   }
 }
