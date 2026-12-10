@@ -12,6 +12,12 @@
         "admob",
         "unity"
       ]
+    },
+    "donutspin": {
+      "order": [
+        "admob",
+        "unity"
+      ]
     }
   }
 }
