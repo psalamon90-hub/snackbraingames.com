@@ -24,6 +24,18 @@
         "admob",
         "unity"
       ]
+    },
+    "sandly": {
+      "order": [
+        "admob",
+        "unity"
+      ]
+    },
+    "arrowtopia": {
+      "order": [
+        "admob",
+        "unity"
+      ]
     }
   }
 }
