@@ -18,6 +18,12 @@
         "admob",
         "unity"
       ]
+    },
+    "arrowtopia": {
+      "order": [
+        "admob",
+        "unity"
+      ]
     }
   }
 }
