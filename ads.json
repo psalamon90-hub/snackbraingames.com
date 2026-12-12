@@ -36,6 +36,12 @@
         "unity",
         "admob"
       ]
+    },
+    "kot": {
+      "order": [
+        "unity",
+        "admob"
+      ]
     }
   }
 }
