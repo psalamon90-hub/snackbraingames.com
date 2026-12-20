@@ -48,6 +48,12 @@
         "unity",
         "admob"
       ]
+    },
+    "spaghettislurp": {
+      "order": [
+        "unity",
+        "admob"
+      ]
     }
   }
 }
