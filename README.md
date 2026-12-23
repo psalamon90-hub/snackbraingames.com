@@ -12,3 +12,4 @@ Static website of Snackbrain Games, served by GitHub Pages on the custom domain 
 - `<game>.html`: one page per game (snackbraingames.com/sandly and so on): self-hosted gameplay film (`assets/film/`, 720p H.264), text, screenshots (`assets/shots/`), Google Play button.
 - `press.html`: press kit; packages in `assets/press/`.
 - `play.html`: links page for social profiles; `?from=youtube` sets the source in the store link (utm_source), nothing is stored.
+- When `assets/site.css` or a picture changes under the same name, raise its `?v=` in the HTML files, or returning visitors see the old one from cache.
