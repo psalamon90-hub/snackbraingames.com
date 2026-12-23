@@ -9,3 +9,6 @@ Static website of Snackbrain Games, served by GitHub Pages on the custom domain 
 - `ads.json`: ad network switch read by the games at start (Heraldom first): `games.<game>.order`, values `admob` and `unity`, first one serves, second is the fallback. Change takes effect at the next app start, no game update.
 - `CNAME`: custom domain for GitHub Pages.
 - No cookies, no analytics, no third-party scripts. Font Barlow (SIL Open Font License) is self-hosted in `fonts/`.
+- `<game>.html`: one page per game (snackbraingames.com/sandly and so on): self-hosted gameplay film (`assets/film/`, 720p H.264), text, screenshots (`assets/shots/`), Google Play button.
+- `press.html`: press kit; packages in `assets/press/`.
+- `play.html`: links page for social profiles; `?from=youtube` sets the source in the store link (utm_source), nothing is stored.
