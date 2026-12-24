@@ -2,6 +2,7 @@
   "_comment": "The \"More games\" screen inside the Snackbrain games. android / ios: what is live in each store (ios: game -> App Store id). order: from the first card. new: games with the badge, always on top. strip: the suggestion after a level (from which level, how many days apart, how many days of silence after it was closed twice). A game added later can be described in \"games\" (id, n, h, poster, face, clip; files only from this site). Read when a game starts.",
   "v": 1,
   "android": [
+    "topple",
     "donut",
     "cat",
     "sandly",
@@ -14,6 +15,7 @@
   ],
   "ios": {},
   "order": [
+    "topple",
     "donut",
     "cat",
     "arrow",
@@ -25,11 +27,35 @@
     "heraldom",
     "trade"
   ],
-  "new": [],
+  "new": [
+    "topple"
+  ],
   "strip": {
     "from": 10,
     "days": 1,
     "quiet": 30
   },
-  "games": {}
+  "games": {
+    "topple": {
+      "id": "sandtopple",
+      "n": {
+        "en": "Sand Topple"
+      },
+      "h": {
+        "en": "Tap the weak spot, topple the castle",
+        "pl": "Dotknij słabego punktu i powal zamek",
+        "de": "Finde die schwache Stelle, kipp die Burg um",
+        "fr": "Touche le point faible, le château tombe",
+        "es": "Toca el punto débil y derriba el castillo",
+        "pt": "Toque no ponto fraco e derrube o castelo",
+        "it": "Tocca il punto debole e il castello crolla",
+        "ja": "弱点をタップして砂のお城をくずそう",
+        "ko": "약한 곳을 톡, 모래성이 와르르",
+        "zh": "點一下弱點，推倒沙堡"
+      },
+      "poster": "https://snackbraingames.com/assets/more/topple.webp",
+      "face": "https://snackbraingames.com/assets/more/topple-face.webp",
+      "clip": "https://snackbraingames.com/assets/more/topple.mp4"
+    }
+  }
 }
