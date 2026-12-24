@@ -1,0 +1,35 @@
+{
+  "_comment": "The \"More games\" screen inside the Snackbrain games. android / ios: what is live in each store (ios: game -> App Store id). order: from the first card. new: games with the badge, always on top. strip: the suggestion after a level (from which level, how many days apart, how many days of silence after it was closed twice). A game added later can be described in \"games\" (id, n, h, poster, face, clip; files only from this site). Read when a game starts.",
+  "v": 1,
+  "android": [
+    "donut",
+    "cat",
+    "sandly",
+    "mom",
+    "arrow",
+    "paws",
+    "dewsum",
+    "heraldom",
+    "trade"
+  ],
+  "ios": {},
+  "order": [
+    "donut",
+    "cat",
+    "arrow",
+    "mom",
+    "sandly",
+    "paws",
+    "dewsum",
+    "spag",
+    "heraldom",
+    "trade"
+  ],
+  "new": [],
+  "strip": {
+    "from": 10,
+    "days": 1,
+    "quiet": 30
+  },
+  "games": {}
+}
