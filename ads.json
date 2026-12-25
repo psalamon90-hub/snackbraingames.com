@@ -60,6 +60,12 @@
         "unity",
         "admob"
       ]
+    },
+    "sandtoons": {
+      "order": [
+        "unity",
+        "admob"
+      ]
     }
   }
 }
