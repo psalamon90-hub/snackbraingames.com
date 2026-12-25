@@ -31,6 +31,12 @@
         "admob"
       ]
     },
+    "sandly-ios": {
+      "order": [
+        "unity",
+        "admob"
+      ]
+    },
     "arrowtopia": {
       "order": [
         "unity",
