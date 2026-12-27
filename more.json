@@ -2,6 +2,7 @@
   "_comment": "The \"More games\" screen inside the Snackbrain games. android / ios: what is live in each store (ios: game -> App Store id). order: from the first card. new: games with the badge, always on top. strip: the suggestion after a level (from which level, how many days apart, how many days of silence after it was closed twice). A game added later can be described in \"games\" (id, n, h, poster, face, clip; files only from this site). Read when a game starts.",
   "v": 1,
   "android": [
+    "toons",
     "spag",
     "topple",
     "donut",
@@ -16,6 +17,7 @@
   ],
   "ios": {},
   "order": [
+    "toons",
     "spag",
     "topple",
     "donut",
@@ -29,7 +31,7 @@
     "trade"
   ],
   "new": [
-    "spag"
+    "toons"
   ],
   "strip": {
     "from": 10,
@@ -57,6 +59,27 @@
       "poster": "https://snackbraingames.com/assets/more/topple.webp",
       "face": "https://snackbraingames.com/assets/more/topple-face.webp",
       "clip": "https://snackbraingames.com/assets/more/topple.mp4"
+    },
+    "toons": {
+      "id": "sandtoons",
+      "n": {
+        "en": "Sand Toons"
+      },
+      "h": {
+        "en": "Pour the sand and watch it come alive",
+        "pl": "Syp piasek i patrz, jak budowla ożywa",
+        "de": "Lass Sand rieseln, bis er lebendig wird",
+        "fr": "Verse le sable et regarde-le prendre vie",
+        "es": "Echa la arena y mira cómo cobra vida",
+        "pt": "Despeje a areia e veja tudo ganhar vida",
+        "it": "Versa la sabbia e guardala prendere vita",
+        "ja": "砂を流すと、砂の作品が動きだす",
+        "ko": "모래를 부으면 작품이 살아 움직여요",
+        "zh": "倒進沙子，看作品活過來"
+      },
+      "poster": "https://snackbraingames.com/assets/more/toons.webp",
+      "face": "https://snackbraingames.com/assets/more/toons-face.webp",
+      "clip": "https://snackbraingames.com/assets/more/toons.mp4"
     }
   }
 }
