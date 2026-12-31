@@ -72,6 +72,12 @@
         "unity",
         "admob"
       ]
+    },
+    "hungrypiano": {
+      "order": [
+        "unity",
+        "admob"
+      ]
     }
   }
 }
